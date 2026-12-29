@@ -20,3 +20,25 @@ Description: Pascal, C-like, Rea and Aether front ends for the PSCAL bytecode VM
  Built from V.1R34-0-gf5a5e8a9 (f5a5e8a9) of github.com/emkey1/pscal for the Devuan 6
  filesystems of AOK-Workstation, without SDL graphics.
 
+Package: pscal
+Architecture: amd64
+Version: 1.36-1
+Priority: optional
+Section: interpreters
+Maintainer: emkey1 <emkey1@users.noreply.github.com>
+Installed-Size: 61668
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2)
+Filename: pool/main/p/pscal/pscal_1.36-1_amd64.deb
+Size: 11034656
+MD5sum: 60d8b4f33676faa79c18a43b60914ab4
+SHA1: 36f8f3ba7c89d562cc3f169116578fbc6027024d
+SHA256: 284925517c0b883a90926069d46dc4194e9cf68521f923a82c4b83c8432188e1
+SHA512: 96c5b92835b42b910a0fefdefe99397f708f469e3a2db14cd38db9cda371f49936488d3b03c00894821eb71a6256daf51ddb3967b9393054fa206f091ba32800
+Homepage: https://github.com/emkey1/pscal
+Description: Pascal, C-like, Rea and Aether front ends for the PSCAL bytecode VM
+ PSCAL compiles Pascal, a C-like language, Rea and Aether to bytecode for one
+ virtual machine, and includes exsh, a shell built on the same runtime.
+ .
+ Built from V.1R36-0-g9c73d4a6 (9c73d4a6) of github.com/emkey1/pscal for the Devuan 6
+ filesystems of AOK-Workstation, without SDL graphics.
+
