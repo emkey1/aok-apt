@@ -44,6 +44,28 @@ Description: Pascal, C-like, Rea and Aether front ends for the PSCAL bytecode VM
 
 Package: pscal
 Architecture: arm64
+Version: 1.36+git48.9218ac49-1
+Priority: optional
+Section: interpreters
+Maintainer: emkey1 <emkey1@users.noreply.github.com>
+Installed-Size: 61176
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2)
+Filename: pool/main/p/pscal/pscal_1.36+git48.9218ac49-1_arm64.deb
+Size: 10541136
+MD5sum: 258e86d7c515a0c1e194fcd96c024d1a
+SHA1: 2b21312ca77401f76948115cae7a4a3f3cc57ce3
+SHA256: 47cec28e1e7e3c777bcb1ead238512a7ff11cc5f03b33f13bcb261df244b3ea0
+SHA512: f798592437326d73c9feef9a60f6d0236fb828d17bd3a7a35214c1874f58f6cb60a27a77b1a4fdac6359d1e54a6236eb44a1f33521e47ee2802d3bbb21650bbf
+Homepage: https://github.com/emkey1/pscal
+Description: Pascal, C-like, Rea and Aether front ends for the PSCAL bytecode VM
+ PSCAL compiles Pascal, a C-like language, Rea and Aether to bytecode for one
+ virtual machine, and includes exsh, a shell built on the same runtime.
+ .
+ Built from V.1R36-48-g9218ac49 (9218ac49) of github.com/emkey1/pscal for the Devuan 6
+ filesystems of AOK-Workstation, without SDL graphics.
+
+Package: pscal
+Architecture: arm64
 Version: 1.36-1
 Priority: optional
 Section: interpreters
